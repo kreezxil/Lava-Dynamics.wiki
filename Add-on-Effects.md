@@ -7,5 +7,5 @@
     * `chunk` is the chunk the volcano is in. you can get the world from it using `chunk.getWorld()`
     * `top` is the y-level of the top of the volcano
 5. Register an instance of your class by using `PostGenEffectRegistry.registerEffect(<youreffectclassinstance>)` in `FMLPostInitializationEvent`
-6. _(Pre-5.6.3)_ Be sure to add your **Lowercase** effect name to the LavaDynamics config
+6. _(Pre-5.6.3)_ Be sure to add your **Lowercase** effect name to the LavaDynamics config _(Post-5.6.3, this is no longer necessary)_
 7. Profit.
