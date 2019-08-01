@@ -1,1 +1,1 @@
-[Addon Effects](https://github.com/kreezxil/Lava-Dynamics/wiki/Add-on-Effects)
+[Add-on Effects](https://github.com/kreezxil/Lava-Dynamics/wiki/Add-on-Effects)
