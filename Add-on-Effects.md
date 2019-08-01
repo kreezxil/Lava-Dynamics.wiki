@@ -6,6 +6,6 @@
 4. Write your effect in `void execute(Chunk chunk, int top)`
     * `chunk` is the chunk the volcano is in. you can get the world from it using `chunk.getWorld()`
     * `top` is the y-level of the top of the volcano
-5. Registry an instance of your class by using `PostGenEffectRegistry.registerEffect(<youreffectclassinstance>)` in `FMLPostInitializationEvent`
+5. Register an instance of your class by using `PostGenEffectRegistry.registerEffect(<youreffectclassinstance>)` in `FMLPostInitializationEvent`
 6. _(Pre-5.6.3)_ Be sure to add your **Lowercase** effect name to the LavaDynamics config
 7. Profit.
