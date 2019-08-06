@@ -13,4 +13,4 @@
 ## Other Notes
 * You can get the world from the volcano chunk using `chunk.getWorld()`
 * `PostGenEffectUtils` has some methods to help you out _(Versions are noted after method)_
-    * `getVolcanoTop` Gives the top of the volcano in a `BlockPos` _(5.6.6)_
+    * `getVolcanoTop` Gives the top of the volcano in a `BlockPos` _(5.6.7)_
